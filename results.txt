@@ -1,0 +1,72 @@
+=== SETIR SAYLARI ===
+dim_date: 365
+dim_person: 846
+dim_item: 300
+fact_borrow: 25000
+
+=== queries\a.sql (33 setir) ===
+branch | year_month | events | revenue
+Nərimanov | 2026-01 | 756 | 39656.95
+Nəsimi | 2026-01 | 794 | 44399.22
+Yasamal | 2026-01 | 769 | 43926.05
+Nərimanov | 2026-02 | 692 | 37086.28
+Nəsimi | 2026-02 | 769 | 40018.16
+Yasamal | 2026-02 | 762 | 39934.45
+Nərimanov | 2026-03 | 713 | 37895.74
+Nəsimi | 2026-03 | 786 | 42534.58
+Yasamal | 2026-03 | 769 | 41480.27
+Nərimanov | 2026-04 | 717 | 37853.42
+
+=== queries\b.sql (44 setir) ===
+year_month | title | borrow_cnt | rnk
+2026-01 | kitab_12 | 16 | 1
+2026-01 | kitab_274 | 15 | 2
+2026-01 | kitab_291 | 15 | 2
+2026-02 | kitab_46 | 16 | 1
+2026-02 | kitab_11 | 15 | 2
+2026-02 | kitab_117 | 14 | 3
+2026-02 | kitab_159 | 14 | 3
+2026-02 | kitab_182 | 14 | 3
+2026-02 | kitab_96 | 14 | 3
+2026-03 | kitab_10 | 15 | 1
+
+=== queries\c.sql (33 setir) ===
+branch | year_month | cnt | prev_cnt | growth_pct
+Nərimanov | 2026-01 | 756 | None | None
+Nərimanov | 2026-02 | 692 | 756 | -8.47
+Nərimanov | 2026-03 | 713 | 692 | 3.03
+Nərimanov | 2026-04 | 717 | 713 | 0.56
+Nərimanov | 2026-05 | 723 | 717 | 0.84
+Nərimanov | 2026-06 | 793 | 723 | 9.68
+Nərimanov | 2026-07 | 792 | 793 | -0.13
+Nərimanov | 2026-08 | 720 | 792 | -9.09
+Nərimanov | 2026-09 | 771 | 720 | 7.08
+Nərimanov | 2026-10 | 783 | 771 | 1.56
+
+=== queries\d.sql (0 setir) ===
+item_id | title
+
+=== queries\e.sql (3 setir) ===
+branch | revenue_scd2 | revenue_scd1 | diff
+Nərimanov | 436206.45 | 429879.48 | 6326.97
+Nəsimi | 435250.20 | 439804.69 | -4554.49
+Yasamal | 464900.04 | 466672.52 | -1772.48
+
+=== queries\f.sql (10 setir) ===
+person_id | year_month | cnt | revenue
+5 | 2026-01 | 4 | 251.60
+5 | 2026-02 | 3 | 146.57
+5 | 2026-03 | 7 | 436.24
+5 | 2026-04 | 4 | 117.14
+5 | 2026-05 | 2 | 111.78
+5 | 2026-06 | 3 | 200.40
+5 | 2026-07 | 3 | 181.93
+5 | 2026-08 | 2 | 27.00
+5 | 2026-09 | 3 | 278.36
+5 | 2026-11 | 4 | 192.88
+
+=== queries\scd2_versions.sql (3 setir) ===
+person_key | person_id | name | branch | plan | valid_from | valid_to | is_current
+806 | 767 | oxucu_767 | Yasamal | standart | 2026-01-01 | 2026-07-01 | False
+807 | 767 | oxucu_767 | Nəsimi | standart | 2026-07-01 | 2026-11-01 | False
+808 | 767 | oxucu_767 | Nərimanov | premium | 2026-11-01 | 9999-12-31 | True
